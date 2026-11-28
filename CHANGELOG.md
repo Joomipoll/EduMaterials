@@ -14,11 +14,12 @@ and this project adheres to a manuscript-adapted version of
 
 <!-- ## [Unreleased] -->
 
-## [0.1.0] — 2026-11-27
+## [0.1.0] — 2026-11-27,28
 
 ### Added
 - Initial repository structure.
-- `Makefile` with `pdf`, `books`, `preview`, `clean` targets.
+- `Makefile` with `pdf`, `books`, `preview`, `check`, `clean` targets.
+- Initial `linear_algebra` and `math_analysis` directories.
 
 ### Notes
 - First commit of the project scaffold; no substantive academic content yet.
