@@ -1,0 +1,70 @@
+project:
+  type: book
+  output-dir: _book/en
+
+filters:
+  - ../assets/lua/gost-meta.lua
+
+book:
+  title: "Linear Algebra"
+  subtitle: "Lecture Notes & Textbook"
+  # author: ""
+  # date: "2026"
+  # date-format: "YYYY"
+  language: en
+
+  chapters:
+    - index.qmd
+  # - part: "Part I. Vector Spaces and Matrices"
+  #    chapters:
+  #      - chapters/en/ch01.qmd
+
+  appendices:
+    - chapters/en/app-a.qmd
+
+language:
+  en:
+    callout-note-title: "Definition"
+    callout-tip-title: "Example"
+    callout-important-title: "Important"
+    callout-caution-title: "Self-Check Questions"
+
+crossref:
+  chapters: true
+  fig-prefix: "Fig."
+  tbl-prefix: "Table"
+  eq-prefix: ""
+  title-delim: " —"
+
+execute:
+  echo: false
+  warning: false
+  message: false
+  freeze: auto
+
+format:
+  pdf:
+    documentclass: scrbook
+    classoption:
+      - twoside
+      - openright
+      - 11pt
+      - numbers=noenddot
+    pdf-engine: lualatex
+    toc: true
+    toc-depth: 2
+    number-sections: true
+    number-depth: 3
+    colorlinks: false
+    geometry:
+      - paperwidth=148mm
+      - paperheight=210mm
+      - top=20mm
+      - bottom=22mm
+      - inner=22mm
+      - outer=18mm
+    linestretch: 1.15
+    indent: true
+    include-in-header: ../assets/latex/preamble.tex
+    include-before-body: ../assets/latex/frontmatter.tex
+    include-after-body: ../assets/latex/colophon.tex

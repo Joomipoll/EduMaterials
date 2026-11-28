@@ -1,0 +1,40 @@
+\frontmatter
+\clearpage
+\thispagestyle{empty}
+
+\makeatletter
+\iflanguage{russian}{
+	% --- RuLoc ---
+	\noindent УДК \gostudc\\
+	ББК \gostbbk\\[1.5cm]
+	\noindent \textbf{\@author}\\
+	\hspace*{1.25cm} \gosttitle\ : учебное пособие / \@author. — 2026.\\[1cm]
+	\begin{small}
+	\noindent \gostannotation
+	\end{small}
+	\vfill
+	\noindent \textbf{Лицензия:} Это произведение доступно по лицензии Creative Commons «Attribution» («Атрибуция») 4.0 Всемирная (CC BY 4.0).
+}{%
+\iflanguage{norsk}{
+	% --- NoLoc ---
+	\noindent \textbf{\@author}\\
+	\hspace*{1.25cm} \textit{\gosttitle} — 2026.\\[1cm]
+	\begin{small}
+	\noindent Åpent læremiddel (Open Educational Resource). Satt med $\mathcal{AMS}\text{-}\LaTeX$ og Quarto.
+	\end{small}
+	\vfill
+	\noindent \textbf{Lisens:} Dette verket er lisensiert under Creative Commons Navngivelse 4.0 Internasjonal (CC BY 4.0).
+}{%
+	% --- EnLoc ---
+	\noindent \textbf{\@author}\\
+	\hspace*{1.25cm} \textit{\gosttitle} — 2026.\\[1cm]
+	\begin{small}
+	\noindent Open Educational Material. Typeset with $\mathcal{AMS}\text{-}\LaTeX$ and Quarto.
+	\end{small}
+	\vfill
+	\noindent \textbf{License:} This work is licensed under a Creative Commons Attribution 4.0 International License (CC BY 4.0).
+}}
+\makeatother
+
+\clearpage
+\mainmatter

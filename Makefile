@@ -1,18 +1,24 @@
 BOOKS := linear_algebra math_analysis
+LANG ?= en
 
-.PHONY: all pdf clean preview $(BOOKS)
+ifeq ($(LANG),en)
+	PROFILE_FLAG :=
+else
+	PROFILE_FLAG := --profile $(LANG)
+endif
+
+.PHONY: all pdf clean preview check $(BOOKS)
 
 all: pdf
 
 pdf: $(BOOKS)
 
 $(BOOKS):
-	cd $@ && quarto render --to pdf
+	cd $@ && quarto render --to pdf $(PROFILE_FLAG)
 
 preview:
-	@echo "Usage: make preview BOOK=t1"
-	@test -n "$(BOOK)" || (echo "Set BOOK=..." && exit 1)
-	cd $(BOOK) && quarto preview
+	@test -n "$(BOOK)" || (echo "Usage: make preview BOOK=linear_algebra [LANG=en|ru|no]" && exit 1)
+	cd $(BOOK) && quarto preview $(PROFILE_FLAG)
 
 check:
 	@for d in $(BOOKS); do \

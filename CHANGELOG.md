@@ -12,7 +12,22 @@ and this project adheres to a manuscript-adapted version of
   existing material without changing the main thesis.
 - **PATCH** — typographical corrections, errata, rendering fixes, bibliography updates.
 
-<!-- ## [Unreleased] -->
+## [Unreleased]
+
+### Added
+- Shared root `assets/` directory with unified LaTeX templates (`preamble.tex`, `frontmatter.tex`, `colophon.tex`), Lua metadata filter (`gost-meta.lua`), and `fonts/` placeholder.
+- LuaLaTeX PDF rendering pipeline configured with `scrbook` ($60\times 90/16$ page geometry), $\mathcal{AMS}\text{-}\LaTeX$ math packages (`amsmath`, `amsthm`, `amssymb`), and `Libertinus` OpenType font family.
+- Unified GOST-compliant typography and cross-referencing rules (`1.25cm` paragraph indentation, endash caption delimiters, left-aligned table captions) across all languages.
+- Multilingual Quarto profile architecture (`_quarto.yml` defaulting to English, `_quarto-ru.yml` with GOST R 7.0.4-2020 UDC/BBK metadata, and `_quarto-no.yml` for Norwegian Bokmål) for both `linear_algebra` and `math_analysis`.
+- Standardized textbook callout block localizations (`Definition`, `Example`, `Important`, `Self-Check Questions`) across `en`, `ru`, and `nb`.
+- CC BY 4.0 license attribution in frontmatter and colophon templates.
+
+### Changed
+- Reorganized book chapter directories into language-specific subdirectories (`chapters/en/`, `chapters/ru/`, `chapters/no/`).
+- Updated `Makefile` to support multilingual rendering and previewing via the `LANG` variable (`LANG ?= en`).
+
+### Removed
+- Redundant per-book `assets/fonts/` directories in favor of the centralized root `assets/` structure.
 
 ## [0.1.0] — 2026-11-27,28
 
