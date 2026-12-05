@@ -24,3 +24,6 @@ _book/
 ## Coordinate matching
 *.synctex.gz
 *.swp
+
+/.quarto/
+**/*.quarto_ipynb

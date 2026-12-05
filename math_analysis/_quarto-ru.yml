@@ -1,0 +1,36 @@
+project:
+  output-dir: _book/ru
+
+lang: ru
+
+book:
+  title: "Математический анализ"
+  subtitle: "Учебное пособие"
+  # author: ""
+  language: ru
+  chapters:
+    - index.ru.qmd
+  #  - part: "Раздел I. Пределы и непрерывность"
+  #    chapters:
+  #      - chapters/ru/ch01.qmdы
+
+language:
+  ru:
+    toc-title-document: "Оглавление"
+    section-title-appendices: "Приложения"
+    crossref-fig-title: "Рисунок"
+    crossref-tbl-title: "Таблица"
+    crossref-thm-title: "Теорема"
+    crossref-lem-title: "Лемма"
+    crossref-def-title: "Определение"
+    crossref-exm-title: "Пример"
+    callout-note-title: "Определение"
+    callout-tip-title: "Пример"
+    callout-important-title: "Важно"
+    callout-caution-title: "Вопросы для самопроверки"
+
+crossref:
+  fig-prefix: "рис."
+  tbl-prefix: "табл."
+  title-delim: " —"
+

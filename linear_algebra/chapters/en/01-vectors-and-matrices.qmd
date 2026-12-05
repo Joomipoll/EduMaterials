@@ -1,0 +1,17 @@
+# Vectors and matrices
+
+This opening chapter establishes the notation for coordinates and matrices and asks how arrays of numbers can encode transformations and systems of equations.
+
+## Questions to keep in view
+
+- What information does a coordinate vector record, and what depends on the chosen coordinate system?
+- How can a matrix represent a rule that acts on vectors?
+- Which operations on matrices correspond to meaningful operations on the problems they describe?
+
+## Learning goals
+
+By the end of this chapter, a reader should be able to describe vectors and matrices using consistent notation, perform basic matrix operations, and explain why matrix multiplication is ordered.
+
+## Working outline
+
+The full chapter will develop these ideas through examples, definitions, worked calculations, and exercises. For now, this page is an editorial scaffold; mathematical claims and exercises will be added as the manuscript is written.

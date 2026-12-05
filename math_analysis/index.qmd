@@ -1,0 +1,21 @@
+---
+title: "Mathematical Analysis"
+subtitle: "A Constructive Introduction"
+---
+
+# About this book {.unnumbered}
+
+This book develops mathematical analysis from precise questions about approximation, change, and the real numbers. It is a work in progress; the opening chapter is a working scaffold, not a completed textbook.
+
+## How to use the book
+
+Pause at each question and make a conjecture before reading on. Track the assumptions in every definition and theorem, and distinguish a picture or numerical experiment from a proof. Chapter pages will include learning goals, worked examples, precise definitions, proofs, and exercises as the manuscript grows.
+
+## Roadmap
+
+1. **Real numbers and sequences** — approximation, order, and the first language of convergence.
+2. **Limits and continuity** — precise definitions and the behavior of functions near a point.
+3. **Differential calculus** — rates of change, derivatives, and their applications.
+4. **Integral calculus** — accumulation, area, and the relationship between differentiation and integration.
+
+The roadmap is provisional. The chapter list in `_quarto.yml` defines what is currently included in the rendered book.

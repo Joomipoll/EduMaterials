@@ -1,0 +1,21 @@
+---
+title: "Linear Algebra"
+subtitle: "A Constructive Introduction"
+---
+
+# About this book {.unnumbered}
+
+This book develops linear algebra by building its main ideas from examples, questions, and explicit reasoning. It is a work in progress; the opening chapter is a working scaffold, not a completed textbook.
+
+## How to use the book
+
+Read actively: try each motivating question before reading its discussion, check each calculation, and note where a definition is used in a proof. Chapter pages will include learning goals, worked examples, precise definitions, and exercises as the manuscript grows.
+
+## Roadmap
+
+1. **Vectors and matrices** — coordinates, elementary operations, and the language used to describe linear problems.
+2. **Systems of linear equations** — elimination and the structure of solution sets.
+3. **Vector spaces** — linear combinations, span, independence, and bases.
+4. **Linear maps** — transformations, matrices, kernels, and images.
+
+The roadmap is provisional. The chapter list in `_quarto.yml` defines what is currently included in the rendered book.

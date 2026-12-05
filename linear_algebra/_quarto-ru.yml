@@ -1,0 +1,31 @@
+project:
+  output-dir: _book/ru
+
+lang: ru
+
+book:
+  title: "Линейная алгебра"
+  subtitle: "Учебное пособие"
+  author: "Копатыч"
+  language: ru
+  chapters:
+    - index.ru.qmd
+    - part: "Раздел I. Векторные пространства и матрицы"
+      chapters:
+        - chapters/ru/ch01.qmd
+
+language:
+  ru:
+    toc-title-document: "Оглавление"
+    section-title-appendices: "Приложения"
+    crossref-fig-title: "Рисунок"
+    crossref-tbl-title: "Таблица"
+    crossref-thm-title: "Теорема"
+    crossref-lem-title: "Лемма"
+    crossref-def-title: "Определение"
+    crossref-exm-title: "Пример"
+    crossref-prf-title: "Доказательство"
+    callout-note-title: "Определение"
+    callout-tip-title: "Пример"
+    callout-important-title: "Важно"
+    callout-caution-title: "Вопросы для самопроверки"

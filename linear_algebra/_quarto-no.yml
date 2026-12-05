@@ -1,0 +1,25 @@
+project:
+  output-dir: _book/no
+
+lang: nb
+
+book:
+  title: "Lineær algebra"
+  subtitle: "Lærebok"
+  language: nb
+  chapters:
+    - index.no.qmd
+  #  - part: "Del I."
+  #    chapters:
+  #      - chapters/no/ch01.qmd
+
+language:
+  nb:
+    callout-note-title: "Definisjon"
+    callout-tip-title: "Eksempel"
+    callout-important-title: "Viktig"
+    callout-caution-title: "Kontrollspørsmål"
+
+crossref:
+  fig-prefix: "Fig."
+  tbl-prefix: "Tabell"
