@@ -1,10 +1,7 @@
 project:
   output-dir: _book/ru
 
-gost:
-  udc: "517(075.8)"
-  bbk: "22.161я73"
-  # annotation: ""
+lang: ru
 
 book:
   title: "Математический анализ"
@@ -15,9 +12,7 @@ book:
     - index.ru.qmd
   #  - part: "Раздел I. Пределы и непрерывность"
   #    chapters:
-  #      - chapters/ru/ch01.qmd
-  appendices:
-    - chapters/ru/app-a.qmd
+  #      - chapters/ru/ch01.qmdы
 
 language:
   ru:

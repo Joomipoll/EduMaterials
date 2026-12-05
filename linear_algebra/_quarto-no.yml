@@ -1,6 +1,8 @@
 project:
   output-dir: _book/no
 
+lang: nb
+
 book:
   title: "Lineær algebra"
   subtitle: "Lærebok"
@@ -10,8 +12,6 @@ book:
   #  - part: "Del I."
   #    chapters:
   #      - chapters/no/ch01.qmd
-  #appendices:
-  #  - chapters/no/app-a.qmd
 
 language:
   nb:
@@ -23,4 +23,3 @@ language:
 crossref:
   fig-prefix: "Fig."
   tbl-prefix: "Tabell"
-  title-delim: " —"

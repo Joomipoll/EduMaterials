@@ -15,16 +15,17 @@ and this project adheres to a manuscript-adapted version of
 ## [Unreleased]
 
 ### Added
-- Shared root `assets/` directory with unified LaTeX templates (`preamble.tex`, `frontmatter.tex`, `colophon.tex`), Lua metadata filter (`gost-meta.lua`), and `fonts/` placeholder.
-- LuaLaTeX PDF rendering pipeline configured with `scrbook` ($60\times 90/16$ page geometry), $\mathcal{AMS}\text{-}\LaTeX$ math packages (`amsmath`, `amsthm`, `amssymb`), and `Libertinus` OpenType font family.
-- Unified GOST-compliant typography and cross-referencing rules (`1.25cm` paragraph indentation, endash caption delimiters, left-aligned table captions) across all languages.
-- Multilingual Quarto profile architecture (`_quarto.yml` defaulting to English, `_quarto-ru.yml` with GOST R 7.0.4-2020 UDC/BBK metadata, and `_quarto-no.yml` for Norwegian Bokmål) for both `linear_algebra` and `math_analysis`.
-- Standardized textbook callout block localizations (`Definition`, `Example`, `Important`, `Self-Check Questions`) across `en`, `ru`, and `nb`.
-- CC BY 4.0 license attribution in frontmatter and colophon templates.
+- Shared root `assets/` directory with unified LaTeX preamble (`assets/latex/preamble.tex`) defining custom colors (`bookaccent`, `bookink`), KOMA-Script headings, and paragraph indentation (`1.25em`).
+- LuaLaTeX PDF rendering pipeline configured with `scrbook` (A5 paper size, `10pt` font, `1.12` line stretch).
+- Introductory English chapter scaffolds for both books (`linear_algebra/chapters/en/01-vectors-and-matrices.qmd` and `math_analysis/chapters/en/01-real-numbers-and-sequences.qmd`) and updated book roadmaps in `index.qmd`.
+- Russian sample chapter (`linear_algebra/chapters/ru/ch01.qmd`) and preface (`linear_algebra/index.ru.qmd`) demonstrating math environments, callouts, and TikZ diagrams.
+- Community and contribution standards (`.github/CODE_OF_CONDUCT.md`, `.github/ISSUE_TEMPLATE/`, `.github/PULL_REQUEST_TEMPLATE.md`) and `LICENSE.md` (CC BY 4.0).
 
 ### Changed
+- Standardized book configurations around a single `_quarto.yml` per book using top-level `lang` (`en`, `ru`, `no`) and unified `_book/` output directory.
 - Reorganized book chapter directories into language-specific subdirectories (`chapters/en/`, `chapters/ru/`, `chapters/no/`).
-- Updated `Makefile` to support multilingual rendering and previewing via the `LANG` variable (`LANG ?= en`).
+- Simplified `Makefile` targets (`all`, `pdf`, `check`, `preview`, `clean`) to render directly from each book's `_quarto.yml` without external `LANG` profile overrides.
+- Updated `README.md` with current build instructions and single-language configuration guidelines.
 
 ### Removed
 - Redundant per-book `assets/fonts/` directories in favor of the centralized root `assets/` structure.

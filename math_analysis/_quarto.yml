@@ -1,71 +1,33 @@
 project:
   type: book
-  output-dir: _book/en
+  output-dir: _book
 
-filters:
-  - ../assets/lua/gost-meta.lua
+lang: en
 
 book:
   title: "Mathematical Analysis"
-  subtitle: "Lecture Notes & Textbook"
-  # author: ""
-  # date: "2026"
-  date-format: "YYYY"
-  language: en
-
+  subtitle: "A Constructive Introduction"
+  author: "EduMaterials"
   chapters:
     - index.qmd
-  #  - part: "Part I. Limits and Continuity"
-  #    chapters:
-  #      - chapters/en/ch01.qmd
-
-  appendices:
-    - chapters/en/app-a.qmd
-
-language:
-  en:
-    callout-note-title: "Definition"
-    callout-tip-title: "Example"
-    callout-important-title: "Important"
-    callout-caution-title: "Self-Check Questions"
-
-crossref:
-  chapters: true
-  fig-prefix: "Fig."
-  tbl-prefix: "Table"
-  eq-prefix: ""
-  title-delim: " —"
-
-execute:
-  echo: false
-  warning: false
-  message: false
-  freeze: auto
+    - chapters/en/01-real-numbers-and-sequences.qmd
 
 format:
   pdf:
     documentclass: scrbook
     classoption:
-      - twoside
-      - openright
-      - 11pt
-      - numbers=noenddot
+      - oneside
+      - openany
+    papersize: a5
+    geometry:
+      - top=18mm
+      - bottom=20mm
+      - left=22mm
+      - right=18mm
+    fontsize: 10pt
+    linestretch: 1.12
     pdf-engine: lualatex
+    include-in-header: ../assets/latex/preamble.tex
     toc: true
-    toc-depth: 2
     number-sections: true
     number-depth: 3
-    colorlinks: false
-    geometry:
-      - paperwidth=148mm
-      - paperheight=210mm
-      - top=20mm
-      - bottom=22mm
-      - inner=22mm
-      - outer=18mm
-    linestretch: 1.15
-    indent: true
-    include-in-header: ../assets/latex/preamble.tex
-    include-before-body: ../assets/latex/frontmatter.tex
-    include-after-body: ../assets/latex/colophon.tex
-

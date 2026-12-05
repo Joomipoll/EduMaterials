@@ -1,23 +1,18 @@
 project:
   output-dir: _book/ru
 
-gost:
-  udc: "512.64(075.8)"
-  bbk: "22.143я73"
-  # annotation: ""
+lang: ru
 
 book:
   title: "Линейная алгебра"
   subtitle: "Учебное пособие"
-  # author: ""
+  author: "Копатыч"
   language: ru
   chapters:
     - index.ru.qmd
-  #  - part: "Раздел I. Векторные пространства и матрицы"
-  #    chapters:
-  #      - chapters/ru/ch01.qmd
-  appendices:
-    - chapters/ru/app-a.qmd
+    - part: "Раздел I. Векторные пространства и матрицы"
+      chapters:
+        - chapters/ru/ch01.qmd
 
 language:
   ru:
@@ -29,12 +24,8 @@ language:
     crossref-lem-title: "Лемма"
     crossref-def-title: "Определение"
     crossref-exm-title: "Пример"
+    crossref-prf-title: "Доказательство"
     callout-note-title: "Определение"
     callout-tip-title: "Пример"
     callout-important-title: "Важно"
     callout-caution-title: "Вопросы для самопроверки"
-
-crossref:
-  fig-prefix: "рис."
-  tbl-prefix: "табл."
-  title-delim: " —"

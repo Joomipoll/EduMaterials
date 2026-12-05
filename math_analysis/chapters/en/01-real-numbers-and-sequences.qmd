@@ -1,0 +1,17 @@
+# Real numbers and sequences
+
+This opening chapter asks how to make approximation precise and how a sequence can approach a value without ever reaching it.
+
+## Questions to keep in view
+
+- What does it mean for one number to be arbitrarily close to another?
+- How can a sequence of rational approximations describe a real number?
+- Which properties of the real numbers make convergence arguments possible?
+
+## Learning goals
+
+By the end of this chapter, a reader should be able to describe a sequence, investigate its behavior with examples, and explain why an informal claim of convergence needs a precise definition.
+
+## Working outline
+
+The full chapter will develop these ideas through examples, definitions, worked arguments, and exercises. For now, this page is an editorial scaffold; mathematical claims and exercises will be added as the manuscript is written.
