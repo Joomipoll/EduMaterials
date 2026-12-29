@@ -1,0 +1,127 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{bookstyle}[2026/12/12 Academic Math Book Style]
+
+% Page geometry
+\RequirePackage[
+  paperwidth=145mm,
+  paperheight=215mm,
+  top=16mm,
+  bottom=18mm,
+  inner=18mm,
+  outer=13mm,
+  headsep=4mm
+]{geometry}
+
+% Fonts (LuaLaTeX)
+\RequirePackage{amsmath,amssymb,amsthm}
+\RequirePackage{unicode-math}
+\setmainfont{Libertinus Serif}
+\setsansfont{Libertinus Sans}
+\setmonofont{DejaVu Sans Mono}[Scale=0.85]
+\setmathfont{Libertinus Math}
+
+% Text density and line breaks
+\RequirePackage{microtype}
+\RequirePackage{indentfirst}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{0pt}
+\linespread{1.05}
+\sloppy
+
+% Charts and tables
+\RequirePackage{tikz}
+\usetikzlibrary{arrows.meta, calc, positioning, angles, quotes}
+\RequirePackage{booktabs}
+
+\RequirePackage{titlesec}
+\RequirePackage{enumitem}
+
+\usepackage{float}
+
+\titleformat{\chapter}[display]
+  {\normalfont\large\bfseries\centering}
+  {\MakeUppercase{\chaptername}\ \thechapter}{0.3em}{\Large}
+\titlespacing*{\chapter}{0pt}{8pt}{14pt}
+
+\titleformat{\section}
+  {\normalfont\normalsize\bfseries}
+  {\S\,\thesection.}{0.5em}{}
+\titlespacing*{\section}{0pt}{11pt plus 2pt minus 2pt}{5pt plus 1pt}
+
+\titleformat{\subsection}
+  {\normalfont\normalsize\itshape\bfseries}
+  {\thesubsection.}{0.5em}{}
+
+% Headers and footers
+\RequirePackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\small\thepage\quad\itshape\leftmark}
+\fancyhead[RO]{\small\itshape\rightmark\quad\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\chaptermark}[1]{\markboth{\thechapter.\ #1}{}}
+\renewcommand{\sectionmark}[1]{\markright{\S\,\thesection.\ #1}}
+
+% Environments for theorems and definitions (multilingual)
+\newcommand{\bookthmname}{Theorem}
+\newcommand{\lemname}{Lemma}
+\newcommand{\defname}{Definition}
+\newcommand{\exmname}{Example}
+\newcommand{\remname}{Remark}
+\newcommand{\exersecname}{Exercises for Chapter}
+
+\AddToHook{package/babel/after}{%
+  \iflanguage{russian}{%
+    \renewcommand{\bookthmname}{Теорема}%
+    \renewcommand{\lemname}{Лемма}%
+    \renewcommand{\defname}{Определение}%
+    \renewcommand{\exmname}{Пример}%
+    \renewcommand{\remname}{Замечание}%
+    \renewcommand{\proofname}{Доказательство}%
+    \renewcommand{\exersecname}{Задачи к главе}%
+  }{}%
+  \iflanguage{norsk}{%
+    \renewcommand{\bookthmname}{Teorem}%
+    \renewcommand{\lemname}{Lemma}%
+    \renewcommand{\defname}{Definisjon}%
+    \renewcommand{\exmname}{Eksempel}%
+    \renewcommand{\remname}{Merknad}%
+    \renewcommand{\proofname}{Bevis}%
+    \renewcommand{\exersecname}{Oppgaver til kapittel}%
+  }{}%
+}
+
+% Section title for chapter exercises
+\newlist{exercises}{enumerate}{1}
+\setlist[exercises]{
+  label=\textbf{\color{bookaccent}\thechapter.\arabic*.},
+  ref=\thechapter.\arabic*,
+  leftmargin=*,
+  itemsep=8pt,
+  topsep=10pt
+}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{\bookthmname}[chapter]
+\newtheorem{lemma}[theorem]{\lemname}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{\defname}
+\newtheorem{example}[theorem]{\exmname}
+
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{\remname}
+
+% Captions for figures and tables
+\RequirePackage[labelsep=endash]{caption}
+
+% Links
+\RequirePackage{xcolor}
+\definecolor{bookaccent}{HTML}{8D3028}
+\RequirePackage[colorlinks=true, linkcolor=bookaccent, urlcolor=bookaccent]{hyperref}
+
+% Figures location
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.8}

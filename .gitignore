@@ -1,0 +1,50 @@
+# 1. Temp
+*~
+*.swp
+*.swo
+*.swn
+.netrwhist
+*.bak
+*.tmp
+.Trash-*
+
+# 2. LaTeX
+*.aux
+*.lof
+*.log
+*.lot
+*.fls
+*.out
+*.toc
+*.fmt
+*.fot
+*.cb
+*.cb2
+.*.lb
+
+# 3. SyncTeX, latexmk
+*.synctex
+*.synctex(busy)
+*.synctex.gz
+*.synctex.gz(busy)
+*.pdfsync
+*.fdb_latexmk
+*.nav
+*.snm
+*.vrb
+
+# 4. Cache, local, build
+build/
+dist/
+out/
+.cache/
+*.o
+*.so
+*.a
+*.exe
+.env
+.env.local
+*.local
+
+# 5. General out
+*.pdf

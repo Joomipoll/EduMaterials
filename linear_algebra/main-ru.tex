@@ -1,0 +1,68 @@
+\raggedbottom
+\documentclass[12pt,twoside,openany]{book}
+
+\usepackage[english,russian]{babel}
+\usepackage{../assets/latex/bookstyle}
+\usepackage{wrapfig}
+
+\begin{document}
+
+% Main page
+\begin{titlepage}
+    \centering
+    \vspace*{3cm}
+    {\fontsize{20}{24}\selectfont\bfseries Линейная алгебра\par}
+    \vspace{0.6cm}
+    {\normalsize Учебное пособие\par}
+    \vfill
+    {\small 2026\par}
+\end{titlepage}
+
+% User
+\newcommand{\scalar}[2]{\left\langle #1, #2 \right\rangle}
+
+% Publication details
+\clearpage
+\thispagestyle{empty}
+\begingroup
+\fontsize{12}{14}\selectfont
+
+\noindent
+УДК 512.64(075.8)(0.034.2)\\
+КПМ 15-01, 15Axx\\
+
+\vspace{1.5\baselineskip}
+
+\noindent
+\textbf{Joomipoll}\\
+\hspace*{1.25em}Линейная алгебра : учебное пособие / Joomipoll. --- 2026.
+
+\vspace{1.5\baselineskip}
+
+\noindent
+\hspace*{1.25em} Учебное пособие посвящено основам линейной алгебры: векторам, системам линейных алгебраических уравнений, векторным пространствам и линейным отображениям. Изложение строится по принципам конструктивизма.
+
+\noindent
+Для студентов младших курсов математических и инженерных специальностей, а также всех желающих изучить предмет с нуля.
+
+\vfill
+
+\noindent
+\begin{tabular}{@{}p{0.62\textwidth}r@{}}
+Creative Commons Attribution 4.0 International (CC BY 4.0).\\[1.5ex]
+\textcopyright\ Joomipoll, 2026 &
+\end{tabular}
+
+\par
+\endgroup
+
+% Table of contents
+\clearpage
+\thispagestyle{plain}
+\tableofcontents
+
+\include{chapters/ru/preface}
+\include{chapters/ru/lms}
+\include{chapters/ru/ch01}
+
+\end{document}
